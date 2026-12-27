@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juntos por Mato Grosso</title>
+  <meta name="description" content="Ajude famílias atingidas pelas enchentes em Mato Grosso.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Juntos por Mato Grosso">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M20 35S7 27 7 16.5C7 10.7 11.4 7 16.2 7c2.2 0 3.8 1 5.8 3.2C23.9 8 25.7 7 27.8 7 32.6 7 37 10.7 37 16.5 37 27 20 35 20 35Z"/><path d="M20 12v16M12 20h16" /></svg>
+      </span>
+      <span>Juntos por <strong>Mato Grosso</strong></span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#campanhas">Campanhas</a>
+      <a href="#cidades">Cidades</a>
+      <a href="#como-ajudar">Como ajudar</a>
+      <a href="#transparencia">Transparência</a>
+    </nav>
+    <a class="btn btn-small" href="doar.html">Quero ajudar</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> Campanha emergencial</div>
+        <h1>Juntos, vamos reconstruir vidas.</h1>
+        <p>Ajude famílias das cidades atingidas pelas enchentes em Mato Grosso a voltar para casa com segurança e dignidade.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="doar.html">
+            Fazer uma doação
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#campanhas">Conhecer campanhas</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact-strip" aria-label="Resumo da campanha">
+      <div class="impact-item">
+        <strong>R$ 284 mil</strong>
+        <span>Arrecadados</span>
+      </div>
+      <div class="impact-item">
+        <strong>1.248</strong>
+        <span>Famílias apoiadas</span>
+      </div>
+      <div class="impact-item">
+        <strong>12</strong>
+        <span>Cidades atendidas</span>
+      </div>
+      <div class="impact-item">
+        <strong>96%</strong>
+        <span>Aplicado em ajuda direta</span>
+      </div>
+    </section>
+
+    <section class="campaigns" id="campanhas">
+      <div class="section-heading">
+        <div>
+          <span class="kicker">Áreas prioritárias</span>
+          <h2>Onde sua ajuda faz diferença</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar campanhas">
+          <button class="filter active" type="button" data-filter="todos">Todos</button>
+          <button class="filter" type="button" data-filter="alimentos">Alimentos</button>
+          <button class="filter" type="button" data-filter="moradia">Moradia</button>
+          <button class="filter" type="button" data-filter="saude">Saúde</button>
+          <button class="filter" type="button" data-filter="agua">Água</button>
+          <button class="filter" type="button" data-filter="roupas">Roupas</button>
+          <button class="filter" type="button" data-filter="cobertores">Cobertores</button>
+        </div>
+      </div>
+
+      <div class="cards">
+        <article class="card" data-category="alimentos">
+          <div class="card-image">
+            <img src="assets/caceres.png" alt="Letreiro turístico de Cáceres, Mato Grosso">
+            <span class="tag">Urgente</span>
+          </div>
+          <div class="card-body">
+            <div class="location">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.5 6-10a6 6 0 1 0-12 0c0 4.5 6 10 6 10Z"/><circle cx="10" cy="8" r="2"/></svg>
+              Cáceres, MT
+            </div>
+            <h3>Cestas básicas para 300 famílias</h3>
+            <p>Distribuição imediata de alimentos, água potável e itens de higiene.</p>
+            <div class="progress-meta">
+              <strong>R$ 42.800</strong>
+              <span>de R$ 60.000</span>
+            </div>
+            <div class="progress"><span style="width:71%"></span></div>
+            <a class="card-button" href="doar.html?campanha=Cestas%20b%C3%A1sicas%20para%20300%20fam%C3%ADlias">Ajudar esta campanha</a>
+          </div>
+        </article>
+
+        <article class="card city-barra" data-category="moradia">
+          <div class="card-image">
+            <img src="assets/barra-do-bugres.png" alt="Brasão de Barra do Bugres">
+            <span class="tag">Reconstrução</span>
+          </div>
+          <div class="card-body">
+            <div class="location">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.5 6-10a6 6 0 1 0-12 0c0 4.5 6 10 6 10Z"/><circle cx="10" cy="8" r="2"/></svg>
+              Barra do Bugres, MT
+            </div>
+            <h3>Reconstrução de casas afetadas</h3>
+            <p>Materiais e mão de obra para famílias retornarem a suas casas.</p>
+            <div class="progress-meta">
+              <strong>R$ 96.200</strong>
+              <span>de R$ 150.000</span>
+            </div>
+            <div class="progress"><span style="width:64%"></span></div>
+            <a class="card-button" href="doar.html?campanha=Reconstru%C3%A7%C3%A3o%20de%20casas%20afetadas">Ajudar esta campanha</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="saude">
+          <div class="card-image">
+            <img src="assets/pocone.png" alt="Igreja e letreiro turístico de Poconé, Mato Grosso">
+            <span class="tag">Saúde</span>
+          </div>
+          <div class="card-body">
+            <div class="location">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.5 6-10a6 6 0 1 0-12 0c0 4.5 6 10 6 10Z"/><circle cx="10" cy="8" r="2"/></svg>
+              Poconé, MT
+            </div>
+            <h3>Atendimento médico e medicamentos</h3>
+            <p>Compra de remédios e apoio a mutirões de saúde em comunidades isoladas.</p>
+            <div class="progress-meta">
+              <strong>R$ 31.500</strong>
+              <span>de R$ 45.000</span>
+            </div>
+            <div class="progress"><span style="width:70%"></span></div>
+            <a class="card-button" href="doar.html?campanha=Atendimento%20m%C3%A9dico%20e%20medicamentos">Ajudar esta campanha</a>
+          </div>
+        </article>
+
+        <article class="card need-card" data-category="agua">
+          <div class="card-image">
+            <img src="assets/agua.svg" alt="Ilustração de galão de água potável">
+            <span class="tag">Necessidade essencial</span>
+          </div>
+          <div class="card-body">
+            <div class="location">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.5 6-10a6 6 0 1 0-12 0c0 4.5 6 10 6 10Z"/><circle cx="10" cy="8" r="2"/></svg>
+              Mato Grosso
+            </div>
+            <h3>Água potável para famílias</h3>
+            <p>Ajude a levar água segura para beber e cozinhar às comunidades atingidas.</p>
+            <div class="need-meta"><strong>Doações a partir de R$ 5</strong><span>Ajuda direta</span></div>
+            <a class="card-button" href="doar.html?campanha=%C3%81gua%20pot%C3%A1vel">Doar para água potável</a>
+          </div>
+        </article>
+
+        <article class="card need-card" data-category="roupas">
+          <div class="card-image">
+            <img src="assets/roupas.svg" alt="Ilustração de roupas para doação">
+            <span class="tag">Recomeço</span>
+          </div>
+          <div class="card-body">
+            <div class="location">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.5 6-10a6 6 0 1 0-12 0c0 4.5 6 10 6 10Z"/><circle cx="10" cy="8" r="2"/></svg>
+              Mato Grosso
+            </div>
+            <h3>Roupas para quem perdeu tudo</h3>
+            <p>Contribua para a compra e distribuição de roupas limpas e adequadas.</p>
+            <div class="need-meta"><strong>Doações a partir de R$ 5</strong><span>Ajuda direta</span></div>
+            <a class="card-button" href="doar.html?campanha=Roupas%20para%20fam%C3%ADlias">Doar para roupas</a>
+          </div>
+        </article>
+
+        <article class="card need-card" data-category="cobertores">
+          <div class="card-image">
+            <img src="assets/cobertores.svg" alt="Ilustração de cobertor dobrado">
+            <span class="tag">Conforto e proteção</span>
+          </div>
+          <div class="card-body">
+            <div class="location">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.5 6-10a6 6 0 1 0-12 0c0 4.5 6 10 6 10Z"/><circle cx="10" cy="8" r="2"/></svg>
+              Mato Grosso
+            </div>
+            <h3>Cobertores para noites frias</h3>
+            <p>Ajude famílias desabrigadas a se protegerem enquanto se recuperam.</p>
+            <div class="need-meta"><strong>Doações a partir de R$ 5</strong><span>Ajuda direta</span></div>
+            <a class="card-button" href="doar.html?campanha=Cobertores%20para%20fam%C3%ADlias">Doar para cobertores</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cities" id="cidades">
+      <div class="section-heading">
+        <div>
+          <span class="kicker">Mato Grosso unido</span>
+          <h2>Cidades na campanha</h2>
+        </div>
+        <p class="cities-intro">Estamos mobilizando apoio para comunidades destas cidades.</p>
+      </div>
+      <ul class="city-list">
+        <li>Rio Branco</li>
+        <li>Salto do Céu</li>
+        <li>Paranatinga</li>
+        <li>Cuiabá</li>
+        <li>Nova Nazaré</li>
+        <li>Alto Paraguai</li>
+        <li>Luciara</li>
+        <li>Chapada dos Guimarães</li>
+        <li>Água Boa</li>
+        <li>Arenápolis</li>
+        <li>Itaúba</li>
+        <li>Nova Brasilândia</li>
+        <li>Vila Rica</li>
+        <li>Confresa</li>
+      </ul>
+    </section>
+
+    <section class="how" id="como-ajudar">
+      <div class="how-inner">
+        <span class="kicker">Como ajudar</span>
+        <h2>Pequenos gestos, grande impacto.</h2>
+        <div class="steps">
+          <div class="step">
+            <span>01</span>
+            <h3>Escolha uma causa</h3>
+            <p>Conheça as campanhas e selecione a região ou necessidade que toca você.</p>
+          </div>
+          <div class="step">
+            <span>02</span>
+            <h3>Faça sua doação</h3>
+            <p>Contribua de forma segura por PIX ou cartão de crédito.</p>
+          </div>
+          <div class="step">
+            <span>03</span>
+            <h3>Acompanhe o impacto</h3>
+            <p>Receba atualizações sobre a entrega e saiba exatamente onde sua ajuda chegou.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="transparency" id="transparencia">
+      <div class="trust-card">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5c0 4.8 3.2 9.2 7.5 10 4.3-.8 7.5-5.2 7.5-10V6L12 3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg>
+        </div>
+        <div>
+          <span class="kicker">Compromisso com a transparência</span>
+          <h2>Você pode acompanhar cada real.</h2>
+        </div>
+        <a href="#" class="text-link">Ver prestação de contas <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M20 35S7 27 7 16.5C7 10.7 11.4 7 16.2 7c2.2 0 3.8 1 5.8 3.2C23.9 8 25.7 7 27.8 7 32.6 7 37 10.7 37 16.5 37 27 20 35 20 35Z"/><path d="M20 12v16M12 20h16"/></svg>
+      </span>
+      <span>Juntos por <strong>Mato Grosso</strong></span>
+    </a>
+    <p>Solidariedade que chega rápido.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

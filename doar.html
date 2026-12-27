@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faça sua doação | Juntos por Mato Grosso</title>
+  <meta name="description" content="Escolha o valor e faça sua doação por PIX.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="payment-page">
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="Voltar para Juntos por Mato Grosso">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M20 35S7 27 7 16.5C7 10.7 11.4 7 16.2 7c2.2 0 3.8 1 5.8 3.2C23.9 8 25.7 7 27.8 7 32.6 7 37 10.7 37 16.5 37 27 20 35 20 35Z"/><path d="M20 12v16M12 20h16" /></svg>
+      </span>
+      <span>Juntos por <strong>Mato Grosso</strong></span>
+    </a>
+    <a class="back-link" href="index.html#campanhas">← Voltar às campanhas</a>
+  </header>
+
+  <main class="payment-main">
+    <div class="payment-heading">
+      <span class="kicker">Sua ajuda chega longe</span>
+      <h1>Faça sua doação</h1>
+      <p id="payment-campaign">Escolha um valor e contribua para apoiar famílias de Mato Grosso.</p>
+    </div>
+
+    <section class="payment-card" aria-label="Pagamento por PIX">
+      <div class="payment-form">
+        <h2>Quanto você quer doar?</h2>
+        <p>Qualquer contribuição a partir de R$ 5 ajuda.</p>
+        <div class="payment-amounts" role="group" aria-label="Escolha o valor da doação">
+          <button type="button" data-amount="5" class="selected">R$ 5</button>
+          <button type="button" data-amount="10">R$ 10</button>
+          <button type="button" data-amount="25">R$ 25</button>
+          <button type="button" data-amount="50">R$ 50</button>
+          <button type="button" data-amount="100">R$ 100</button>
+        </div>
+        <label class="payment-custom">
+          <span>Outro valor (mínimo R$ 5)</span>
+          <div>R$ <input id="custom-amount" type="number" min="5" step="0.01" inputmode="decimal" placeholder="Ex.: 75,00"></div>
+        </label>
+
+        <div class="chosen-amount" aria-live="polite">
+          <span>Valor selecionado</span>
+          <strong id="chosen-amount">R$ 5,00</strong>
+        </div>
+
+        <div class="payment-note">
+          O QR Code usa a chave de telefone e inclui o valor selecionado. O PIX copia e cola usa a chave aleatória e o mesmo valor.
+        </div>
+      </div>
+
+      <div class="pix-panel">
+        <span class="pix-label"><span class="pix-dot"></span> PIX • pagamento instantâneo</span>
+        <div class="qr-frame">
+          <canvas id="payment-qr" role="img" aria-label="QR Code PIX da chave de telefone"></canvas>
+        </div>
+        <strong class="recipient">GOVERNO DE MATO GROSSO</strong>
+        <span class="recipient-city">CUIABÁ — MT</span>
+        <p class="verify-warning">Confira o nome do destinatário que aparece no seu banco antes de confirmar o pagamento.</p>
+        <button class="copy-button" type="button" id="copy-pix">Copiar PIX copia e cola</button>
+        <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
+        <label class="pix-code-fallback" id="pix-code-fallback" hidden>
+          PIX copia e cola para copiar manualmente
+          <textarea id="manual-pix-code" readonly></textarea>
+        </label>
+      </div>
+    </section>
+
+    <section class="key-options">
+      <h2>Prefere copiar uma chave PIX?</h2>
+      <p>Você pode usar a chave de telefone ou a chave aleatória.</p>
+      <div class="key-row">
+        <div><span>Telefone</span><strong>+55 66 99258-4452</strong></div>
+        <button type="button" data-copy="+5566992584452">Copiar chave</button>
+      </div>
+      <div class="key-row">
+        <div><span>Chave aleatória</span><strong>1cc8f238-9aa9-4348-8434-c690f635af10</strong></div>
+        <button type="button" data-copy="1cc8f238-9aa9-4348-8434-c690f635af10">Copiar chave</button>
+      </div>
+      <p class="key-feedback" id="key-feedback" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M20 35S7 27 7 16.5C7 10.7 11.4 7 16.2 7c2.2 0 3.8 1 5.8 3.2C23.9 8 25.7 7 27.8 7 32.6 7 37 10.7 37 16.5 37 27 20 35 20 35Z"/><path d="M20 12v16M12 20h16"/></svg>
+      </span>
+      <span>Juntos por <strong>Mato Grosso</strong></span>
+    </a>
+    <p>Solidariedade que chega rápido.</p>
+  </footer>
+  <script src="assets/qrcode-generator.js"></script>
+  <script src="payment.js"></script>
+</body>
+</html>
