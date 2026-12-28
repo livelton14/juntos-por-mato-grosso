@@ -30,8 +30,8 @@ function buildPixPayload(key, amount) {
     tlv("53", "986"),
     tlv("54", amount.toFixed(2)),
     tlv("58", "BR"),
-    tlv("59", "GOVERNO DE MATO GROSSO"),
-    tlv("60", "CUIABA"),
+    tlv("59", "DOACAO SOLIDARIA"),
+    tlv("60", "MATO GROSSO"),
     tlv("62", tlv("05", "***")),
     "6304"
   ].join("");

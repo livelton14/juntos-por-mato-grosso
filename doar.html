@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Faça sua doação | Raízes Solidárias MT</title>
   <meta name="description" content="Escolha o valor e faça sua doação por PIX.">
+  <meta name="theme-color" content="#174b3b">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -21,7 +22,7 @@
 
   <main class="payment-main">
     <div class="payment-heading">
-      <span class="kicker">Sua ajuda chega longe</span>
+      <span class="kicker">Contribuição por PIX</span>
       <h1>Faça sua doação</h1>
       <p id="payment-campaign">Escolha um valor e contribua para apoiar famílias de Mato Grosso.</p>
     </div>
@@ -29,7 +30,7 @@
     <section class="payment-card" aria-label="Pagamento por PIX">
       <div class="payment-form">
         <h2>Quanto você quer doar?</h2>
-        <p>Qualquer contribuição a partir de R$ 5 ajuda.</p>
+        <p>Escolha um valor a partir de R$ 5.</p>
         <div class="payment-amounts" role="group" aria-label="Escolha o valor da doação">
           <button type="button" data-amount="5" class="selected">R$ 5</button>
           <button type="button" data-amount="10">R$ 10</button>
@@ -48,7 +49,7 @@
         </div>
 
         <div class="payment-note">
-          O QR Code usa a chave de telefone e inclui o valor selecionado. O PIX copia e cola usa a chave aleatória e o mesmo valor.
+          O QR Code e o PIX copia e cola incluem o valor selecionado. Antes de confirmar, confira no aplicativo do banco quem receberá o pagamento. Se não reconhecer o beneficiário, não conclua a transferência.
         </div>
       </div>
 
@@ -57,9 +58,9 @@
         <div class="qr-frame">
           <canvas id="payment-qr" role="img" aria-label="QR Code PIX da chave de telefone"></canvas>
         </div>
-        <strong class="recipient">GOVERNO DE MATO GROSSO</strong>
-        <span class="recipient-city">CUIABÁ — MT</span>
-        <p class="verify-warning">Confira o nome do destinatário que aparece no seu banco antes de confirmar o pagamento.</p>
+        <strong class="recipient">Identificação da campanha</strong>
+        <span class="recipient-city">Confira o beneficiário no banco</span>
+        <p class="verify-warning">O aplicativo do banco informa o titular vinculado à chave PIX. Confirme os dados antes de pagar.</p>
         <button class="copy-button" type="button" id="copy-pix">Copiar PIX copia e cola</button>
         <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
         <label class="pix-code-fallback" id="pix-code-fallback" hidden>
