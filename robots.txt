@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://livelton14.github.io/juntos-por-mato-grosso/sitemap.xml
